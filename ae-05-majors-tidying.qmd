@@ -1,5 +1,7 @@
 ---
 title: "AE 05: Tidying StatSci Majors"
+author: "Derek Dubrule"
+date: "2026-02-05"
 ---
 
 ## Goal
